@@ -13,6 +13,6 @@
   "author": "Xolani Mgube",
   "license": "ISC",
   "dependencies": {
-    "jasmine": "^3.5.0"
+    "jasmine": "^3.6.1"
   }
 }
